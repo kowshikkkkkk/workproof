@@ -26,7 +26,7 @@ Working professionals who write weekly updates or appraisal self-reviews.
 | Block AI text with new numbers | Lowers the risk of made-up results | Some good rewrites may be rejected |
 
 ## Privacy
-Wins and files are saved in your browser. Text you use with AI is sent through a Cloudflare Worker to Groq. The appraisal summary also sends file names and who can confirm. File contents are not sent.
+Wins and files are saved in your browser. Text you use with AI is sent through a Cloudflare Worker to Groq. The appraisal summary also sends file names and who can confirm. File contents are not sent. Anonymous usage events (such as a saved win) go to PostHog, without typed text or file names.
 
 ## Built with
 A single HTML file on GitHub Pages, a Cloudflare Worker, and Groq (openai/gpt-oss-20b). All on free plans. Built with help from Claude.
